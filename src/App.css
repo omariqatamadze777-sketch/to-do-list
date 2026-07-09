@@ -1,0 +1,133 @@
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.container {
+  min-height: 100vh;
+  position: relative;
+}
+
+.App {
+  margin-left: 39px;
+  padding-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.line {
+  margin-left: -20px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.middle2 {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+}
+h3 {
+  margin-left: 320px;
+}
+.all {
+  all: unset;
+}
+.active {
+  all: unset;
+}
+.completed {
+  all: unset;
+}
+.button {
+  background-color: black;
+  color: white;
+  width: 90px;
+  height: 35px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+h1 {
+  text-align: center;
+  margin: 0;
+  padding-bottom: 20px;
+  margin-top: -120px;
+}
+.learn {
+  width: 570px;
+  height: 60px;
+  margin: 0 auto 60px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  border-radius: 7px;
+  padding: 0 15px;
+
+}
+
+.learn-start {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.learn-end {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.input {
+  width: 439px;
+  height: 33px;
+  border-radius: 10px;
+  padding: 0 10px;
+}
+
+.middle {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding-bottom: 30px;
+}
+h3 {
+  display: flex;
+  justify-content: center;
+}
+.dude {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.list {
+  all: unset;
+  padding-left: 20px;
+  padding-right: 20px;
+  background-color: #f5f5f5;
+  border-radius: 10px;
+}
+
+h2 {
+  width: 402px;
+}
+.menu {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.settings {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.moon {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  cursor: pointer;
+}
